@@ -1,0 +1,50 @@
+# platform-adapter-mcp
+# =====================
+# Add your platform credentials here.
+# Only platforms with filled credentials will be active.
+
+# Global settings
+settings:
+  cache_ttl: 300          # Cache API responses for 5 minutes
+  rate_limit: true        # Respect platform rate limits
+  default_limit: 25       # Default number of results
+  log_level: "INFO"
+
+# Platform credentials
+# Fill in the ones you have accounts for.
+platforms:
+
+  hackerone:
+    enabled: true
+    username: "your_username"
+    api_token: "your_api_token"            # From hackerone.com/settings/api
+
+  intigriti:
+    enabled: true
+    api_token: "your_intigriti_token"      # From intigriti.com researcher settings
+
+  bugcrowd:
+    enabled: true
+    session_cookie: "_bugcrowd_session=..." # Extract from browser after login
+    csrf_token: "..."                       # From the meta tag on submissions page
+
+  code4rena:
+    enabled: true
+    session_cookie: "C4AUTH-LOGIN=..."
+    jwt_token: "eyJ..."                     # Same value as session cookie
+
+  yeswehack:
+    enabled: true
+    session_cookie: "intercom-session-...=..."  # Extract from browser
+
+  immunefi:
+    enabled: false
+    session_cookie: ""                      # Requires KYC; leave disabled if not eligible
+
+  sherlock:
+    enabled: false
+    session_cookie: ""
+
+  hackenproof:
+    enabled: false
+    api_token: ""

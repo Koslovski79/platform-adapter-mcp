@@ -1,0 +1,25 @@
+# Don't ship credentials or local config
+config.yaml
+config.local.yaml
+*.local.*
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Editor / OS
+.DS_Store
+.idea/
+.vscode/
+
+# Build / test
+build/
+dist/
+.pytest_cache/
+.coverage
+
+# Logs
+*.log
